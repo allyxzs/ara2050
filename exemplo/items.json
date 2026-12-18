@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Notes summarizer",
+      "sensitivity": 9,
+      "offline_pct": 95,
+      "ram_gb": 6
+    },
+    {
+      "name": "Photo tagger",
+      "sensitivity": 8,
+      "offline_pct": 90,
+      "ram_gb": 8
+    },
+    {
+      "name": "Code assistant",
+      "sensitivity": 7,
+      "offline_pct": 85,
+      "ram_gb": 12
+    },
+    {
+      "name": "Voice transcriber",
+      "sensitivity": 10,
+      "offline_pct": 80,
+      "ram_gb": 10
+    },
+    {
+      "name": "Email triage",
+      "sensitivity": 9,
+      "offline_pct": 70,
+      "ram_gb": 7
+    },
+    {
+      "name": "Image generator",
+      "sensitivity": 4,
+      "offline_pct": 75,
+      "ram_gb": 24
+    }
+  ]
+}
