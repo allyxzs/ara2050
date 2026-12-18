@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354">
+<rect width="900" height="100%" fill="#070b14"/>
+<text x="36" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f1f5f9">ARA 2050 — Local AI Privacy Planner</text>
+<text x="36" y="70" font-family="sans-serif" font-size="15" fill="#94a3b8">Privacy fit (0-100) · demo 2026-12-18</text>
+<text x="36" y="116" font-family="sans-serif" font-size="16" fill="#e2e8f0">Notes summarizer</text>
+<rect x="300" y="96" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="96" width="414.0" height="24" rx="12" fill="#34d399"/>
+<text x="776" y="116" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">90.0</text>
+<text x="36" y="160" font-family="sans-serif" font-size="16" fill="#e2e8f0">Voice transcriber</text>
+<rect x="300" y="140" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="140" width="399.3" height="24" rx="12" fill="#34d399"/>
+<text x="776" y="160" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">86.8</text>
+<text x="36" y="204" font-family="sans-serif" font-size="16" fill="#e2e8f0">Photo tagger</text>
+<rect x="300" y="184" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="184" width="379.5" height="24" rx="12" fill="#34d399"/>
+<text x="776" y="204" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">82.5</text>
+<text x="36" y="248" font-family="sans-serif" font-size="16" fill="#e2e8f0">Email triage</text>
+<rect x="300" y="228" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="228" width="370.8" height="24" rx="12" fill="#34d399"/>
+<text x="776" y="248" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">80.6</text>
+<text x="36" y="292" font-family="sans-serif" font-size="16" fill="#e2e8f0">Code assistant</text>
+<rect x="300" y="272" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="272" width="339.5" height="24" rx="12" fill="#34d399"/>
+<text x="776" y="292" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">73.8</text>
+<text x="36" y="336" font-family="sans-serif" font-size="16" fill="#e2e8f0">Image generator</text>
+<rect x="300" y="316" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="316" width="226.8" height="24" rx="12" fill="#34d399"/>
+<text x="776" y="336" font-family="sans-serif" font-size="17" font-weight="bold" fill="#34d399">49.3</text>
+</svg>
